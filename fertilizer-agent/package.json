@@ -1,0 +1,12 @@
+{
+  "name": "fertilizer-recommendation-agent",
+  "version": "1.0.0",
+  "description": "AI-powered fertilizer recommendation system for sustainable agriculture",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": ["fertilizer", "agriculture", "ai", "recommendation", "sustainability"],
+  "author": "Your Name",
+  "license": "MIT"
+}
